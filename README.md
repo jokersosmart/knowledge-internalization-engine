@@ -4,9 +4,17 @@
 
 A personal knowledge internalization system powered by the 4! Thinking Framework, SCAMPER, Socratic iteration, spaced repetition, and gamification.
 
+## System architecture
+
+![Knowledge Internalization Engine system architecture](docs/architecture/system_architecture.png)
+
+> 若圖片未立即顯示，可直接開啟 [流程架構圖 PNG](docs/architecture/system_architecture.png)，或查看 [Mermaid 原始檔](docs/architecture/system_architecture.mmd)。
+
+The architecture connects the complete path from input and capture, through AI-assisted processing and practice, to internalized library knowledge, output, gamification, notifications, and dashboard feedback.
+
 ## Knowledge lifecycle
 
-`Input → Practice → Library → Output → Evolution`
+`Input → Capture → Practice → Library → Output → Evolution`
 
 The repository is organized around a simple principle: knowledge is not considered complete when it is collected; it becomes useful when it can be explained, applied, connected, and reused.
 
@@ -22,7 +30,16 @@ The repository is organized around a simple principle: knowledge is not consider
 
 ## Included design artifacts
 
-The initial commit includes the complete supplied design set, including the PRD, product requirements, folder and repository structures, AI scripts, gamification, daily workflow, bot setup guides, thinking frameworks, system architecture source (`.mmd`), and rendered architecture image (`.png`).
+The initial design set is included in the repository. The newly provided file **個人知識內化系統 (Personal Knowledge Internalization System, PKIS)** has the same SHA-256 content as `docs/specifications/knowledge_system_prd.md`, so it is already included there under a normalized filename to keep the repository portable across systems.
+
+Key documents include:
+
+- [PKIS product requirements document](docs/specifications/knowledge_system_prd.md)
+- [Product requirements](docs/specifications/product_requirements.md)
+- [Repository structure](docs/specifications/repo_structure.md)
+- [Folder structure](docs/specifications/folder_structure.md)
+- [System architecture source](docs/architecture/system_architecture.mmd)
+- [System architecture image](docs/architecture/system_architecture.png)
 
 ## Status
 
