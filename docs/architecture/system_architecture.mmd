@@ -1,0 +1,106 @@
+graph TB
+    subgraph Input["📥 輸入層 (Input Layer)"]
+        direction TB
+        Podcast["🎧 Podcast / 線上課程"]
+        Article["📖 文章 / 書籍"]
+        Work["💼 工作靈感"]
+        Notion["📝 Notion 舊資料遷移"]
+    end
+
+    subgraph Capture["🗂️ 收集層 (Capture Layer)"]
+        direction TB
+        TelegramBot["📱 Telegram Bot<br/>快速語音/文字輸入"]
+        CursorIDE["💻 Cursor IDE<br/>直接編輯 .md"]
+        Inbox["00_Inbox/<br/>原始收集箱"]
+    end
+
+    subgraph AI_Engine["🤖 AI 引擎層 (AI Engine)"]
+        direction TB
+        AutoClassify["自動分類<br/>標籤推薦"]
+        CrossLink["跨領域連結<br/>偵測"]
+        SCAMPER_AI["SCAMPER<br/>創意提問生成"]
+        Socratic_AI["蘇格拉底式<br/>迭代提問"]
+        ReviewScheduler["間隔複習<br/>排程計算"]
+        OutputVerify["輸出驗證題<br/>生成"]
+    end
+
+    subgraph Lifecycle["🔄 知識生命週期 (Knowledge Lifecycle)"]
+        direction LR
+        L1["L1 認知<br/>01_Input_Data/"]
+        L2["L2 理解<br/>02_Practice/"]
+        L3["L3 應用<br/>02_Practice/"]
+        L4["L4 精通<br/>03_Library/"]
+        L5["L5 創新<br/>03_Library/"]
+    end
+
+    subgraph Output["📤 輸出與應用層"]
+        direction TB
+        Projects["04_Projects/<br/>實際專案產出"]
+        Teaching["教別人<br/>費曼技巧驗證"]
+        Writing["寫作 / 文章<br/>知識輸出"]
+    end
+
+    subgraph Gamification["🎮 遊戲化層 (Gamification)"]
+        direction TB
+        Heatmap["🟩 GitHub 風格熱力圖"]
+        SkillTree["🌳 技能樹 / 地圖探索"]
+        Achievement["🏆 成就系統"]
+        ProgressBar["📊 Markdown 進度條"]
+    end
+
+    subgraph Notification["🔔 提醒推播層"]
+        direction TB
+        DiscordBot["Discord Bot<br/>深度挑戰 / 統計報告"]
+        TelegramPush["Telegram Bot<br/>輕量複習 / 快速回顧"]
+        GitHubActions["GitHub Actions<br/>Cron 定時觸發"]
+    end
+
+    subgraph Dashboard["📊 儀表板"]
+        direction TB
+        WebDash["網頁 Dashboard"]
+        MDDash["DASHBOARD.md"]
+    end
+
+    Podcast --> TelegramBot
+    Article --> CursorIDE
+    Work --> TelegramBot
+    Notion --> CursorIDE
+
+    TelegramBot --> Inbox
+    CursorIDE --> Inbox
+
+    Inbox --> AutoClassify
+    AutoClassify --> L1
+
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+
+    CrossLink -.->|偵測連結| L1
+    CrossLink -.->|偵測連結| L2
+    SCAMPER_AI -.->|提問| L2
+    Socratic_AI -.->|提問| L2
+    ReviewScheduler -.->|排程| L3
+    OutputVerify -.->|驗證| L4
+
+    L4 --> Projects
+    L4 --> Teaching
+    L5 --> Writing
+    L5 -.->|進化回饋| L4
+
+    GitHubActions --> DiscordBot
+    GitHubActions --> TelegramPush
+    ReviewScheduler --> GitHubActions
+
+    L1 -.-> Heatmap
+    L2 -.-> Heatmap
+    L3 -.-> SkillTree
+    L4 -.-> Achievement
+    L5 -.-> Achievement
+
+    Heatmap --> WebDash
+    Heatmap --> MDDash
+    SkillTree --> WebDash
+    Achievement --> WebDash
+    ProgressBar --> MDDash
