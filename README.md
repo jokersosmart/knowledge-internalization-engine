@@ -18,6 +18,12 @@ The architecture connects the complete path from input and capture, through AI-a
 
 The repository is organized around a simple principle: knowledge is not considered complete when it is collected; it becomes useful when it can be explained, applied, connected, and reused.
 
+## Try SCAMPER without a bot
+
+1. Read sections 1 and 3 of the [SCAMPER example](03_Library/Core_Frameworks/scamper_method.md). Pick one of the seven ways to change a process.
+2. Close your notes. Explain that idea to a beginner in your own words and give an everyday example of your own.
+3. Reopen the example and compare it with your answer. What changed in your example, and how does it illustrate the idea? If the connection is unclear, try the [teaching prompt in section 5.5](docs/specifications/knowledge_system_prd.md).
+
 ## Repository map
 
 - `00_Inbox/` — zero-friction capture area
