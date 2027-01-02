@@ -22,3 +22,8 @@ npm-debug.log*
 
 # Generated local data
 99_System/dashboard/data/*.local.json
+# Python
+*.pyc
+# 本機私密設定
+.claude/settings.local.json
+# starter 衝突副本不自動忽略，請人工處理
